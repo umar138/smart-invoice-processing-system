@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  invoice-dashboard:
+    build: .
+    container_name: smart_invoice_dashboard
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+    env_file:
+      - .env
+    restart: unless-stopped

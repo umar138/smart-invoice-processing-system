@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/invoices.db
+data/invoices/*
+data/exports/*
+data/logs/*
+data/incoming/*
+data/tmp_upload/
+.pytest_cache/
+*.egg-info/
+.DS_Store
