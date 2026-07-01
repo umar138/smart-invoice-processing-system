@@ -1,6 +1,5 @@
 # 🧾 Smart Invoice Processing & Financial Document Automation System
 
-**Teyzix Core Internship — Task PY-3**
 Production-ready Python system that automates invoice ingestion, data extraction,
 validation, storage, reporting, and export for accounting/finance teams.
 
@@ -186,6 +185,5 @@ invoices for teams that need it.
 
 ## Author
 
-Umar Khan — Computer Science, Iqra University
-Teyzix Core Python Development Internship (June Batch 2026)
+Umar Farooq
 GitHub: [umar138](https://github.com/umar138)

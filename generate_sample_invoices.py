@@ -1,5 +1,6 @@
 """
 generate_sample_invoices.py
+THIS IS JUST FOR TESTING (FAKE DATA)
 ----------------------------
 Generates a set of realistic sample invoice PDFs (including some with
 intentional issues like missing fields or duplicate numbers) for testing
