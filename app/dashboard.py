@@ -70,8 +70,8 @@ with tabs[0]:
     c1, c2, c3, c4, c5 = st.columns(5)
     c1.metric("Total Invoices", stats["total_invoices"])
     c2.metric("Total Vendors", stats["total_vendors"])
-    c3.metric("Total Amount", f"{stats['total_amount']:,.2f}")
-    c4.metric("Pending Amount", f"{stats['pending_amount']:,.2f}")
+    c3.metric("Total Amount", f"$ {stats['total_amount']:,.2f}")
+    c4.metric("Pending Amount", f"$ {stats['pending_amount']:,.2f}")
     c5.metric("Validation Errors", stats["validation_errors"])
 
     st.markdown("---")
